@@ -7,7 +7,8 @@ count logs of out-of-oder blocks with:
 
 Sample results from instance running inn aws `us-west-2b`:
 
-```     46 aka
+```     
+     46 aka
      33 etsc
      42 etz
      34 genom
