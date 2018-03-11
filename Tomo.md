@@ -1,4 +1,4 @@
-If tomo is a PoA-testnet with almost 0 transactions, why are there so many duplicate blocks being produced?
+If tomo is a PoA-testnet with almost 0 transactions, why are there so many duplicate blocks being produced?  Is a 2s block time unstable?
 
 Sample logs produced:
 
