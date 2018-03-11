@@ -2,7 +2,8 @@ If tomo is a PoA-testnet network with almost 0 transactions, why are there so ma
 
 Sample logs produced:
 
-```2018-03-11 20:26:30.435  WARN 6 --- [ool-10-thread-1] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929454, blockHash=0x91de87a3355357769f252a1290bdd24df32f4004cd5d49f955c9652c357bb705) current=SimpleBlock(blockNumber=2929454, blockHash=0x6eb03590bc5f12c0dfd3145ea9633282e2411f09633d5eedd1bc5ad25cfc58f2)
+```
+2018-03-11 20:26:30.435  WARN 6 --- [ool-10-thread-1] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929454, blockHash=0x91de87a3355357769f252a1290bdd24df32f4004cd5d49f955c9652c357bb705) current=SimpleBlock(blockNumber=2929454, blockHash=0x6eb03590bc5f12c0dfd3145ea9633282e2411f09633d5eedd1bc5ad25cfc58f2)
 2018-03-11 20:26:44.541  WARN 6 --- [ool-10-thread-2] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929460, blockHash=0x8a828ce5d9aaa8188b9ced0866d76ae2b50741fdb9c5517291cd5352ffa98c3c) current=SimpleBlock(blockNumber=2929460, blockHash=0x91a8de5247d9c46ed08f26c596d97e5d435a1bfe05b09a2be76c86a22e9f082f)
 2018-03-11 20:26:45.072  WARN 6 --- [ool-10-thread-2] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929461, blockHash=0x20d0c368c5ac9617e61b149b0ab9533670ab5834c891aea84a89245f298b5bf4) current=SimpleBlock(blockNumber=2929461, blockHash=0x1b95dc5b194f54ec38521690514122630cc9f23dea61522372288530f37cb1c5)
 2018-03-11 20:26:59.520  WARN 6 --- [ool-10-thread-1] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929467, blockHash=0x26c1c6f676ec51e6f044a34f228284030220565c8e1a634db34ec8fd0fdb041b) current=SimpleBlock(blockNumber=2929467, blockHash=0x169c26872b93f809eb92c9c3e610791231286d020002eb87044ce9d71dfbc355)
