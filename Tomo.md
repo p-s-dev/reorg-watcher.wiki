@@ -11,7 +11,7 @@ Sample logs produced:
 2018-03-11 20:28:29.539  WARN 6 --- [ool-10-thread-2] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929509, blockHash=0xc0c2bb4a1c9089b93067dd5c51a29e045e22ee985ce9ea4327be8319c24e181a) current=SimpleBlock(blockNumber=2929509, blockHash=0x5e576ce5881791ea4e2a8fe5607f7858f4d29ccdc277fcf7bf0f9302de09f8fa)
 2018-03-11 20:29:43.978  WARN 6 --- [ool-10-thread-1] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929547, blockHash=0xc1e5e3e3fcc6d3442f664d700a131406fe6198b14c350c710fea8f8dfc869047) current=SimpleBlock(blockNumber=2929547, blockHash=0x9d638af4e20c6cc52e5a6517722ffcd34f6d118f1224c7c04786c65d7ca576c0)
 2018-03-11 20:30:00.384  WARN 6 --- [ool-10-thread-2] c.p.m.chainreorg.service.MonitorService  : Blocks out of order.  network=tomo previous=SimpleBlock(blockNumber=2929560, blockHash=0xabfc49ade1e11e82fb91a8b2ef497967ab6bfbd76c174cadc746c711b0eb3077) current=SimpleBlock(blockNumber=2929560, blockHash=0x9a2374c35b1ed19d0c6d25a25cbf0476bf7c24d3549379df61df669456f7147f)
-
+```
 
 This clearly looks like, for example, block `2929454` was created with hash `0x91de87a33` and *ALSO* hash `0x6eb03590b`
 
