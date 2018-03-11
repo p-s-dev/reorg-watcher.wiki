@@ -1,4 +1,4 @@
-If tomo is a PoA-testnet network with almost 0 transactions, why are there so many duplicate blocks being produced?
+If tomo is a PoA-testnet with almost 0 transactions, why are there so many duplicate blocks being produced?
 
 Sample logs produced:
 
