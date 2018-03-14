@@ -19,3 +19,17 @@ Sample results from instance running inn aws `us-west-2b`:
       6 whale
 ```
 
+After running for 3 days:
+
+```
+    960 aka
+      2 ellaism
+    169 etsc
+    285 etz
+    470 genom
+    534 hotelbyte
+     97 music
+    541 pirl
+  15447 tomo
+     71 whale
+```
